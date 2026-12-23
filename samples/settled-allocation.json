@@ -1,0 +1,16 @@
+{
+  "source": "unit-test",
+  "description": "A settled record with both constituencies represented.",
+  "input": {
+    "codes": ["KEN", "UGA"],
+    "year": 2022,
+    "seats": 11,
+    "counts": [54252461, 47312719]
+  },
+  "expected": {
+    "status": "RATIFIED",
+    "allocation": [6, 5],
+    "populations": [54252461, 47312719],
+    "frozen": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "Shape of the string returned by record(id). Ids start at 1. Unknown ids return an empty string.",
+  "owner": "0x…",
+  "delegate": "0x…",
+  "codes": ["", ""],
+  "year": 0,
+  "seats": 0,
+  "status": "DRAFT | RATIFIED | FROZEN",
+  "populations": [0, 0],
+  "allocation": [0, 0],
+  "presence": {
+    "owner": "always",
+    "delegate": "always",
+    "codes": "always",
+    "year": "always",
+    "seats": "always",
+    "status": "always",
+    "populations": "settled records only",
+    "allocation": "settled records only"
+  },
+  "invariants": [
+    "allocation sums to seats",
+    "populations matches the ordered pair submitted at settlement",
+    "status FROZEN implies at least one entry of allocation is zero",
+    "a settled record is never rewritten"
+  ]
+}

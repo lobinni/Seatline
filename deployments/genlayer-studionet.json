@@ -1,0 +1,16 @@
+{
+  "network": "genlayer-studionet",
+  "label": "GenLayer Studionet",
+  "chainId": 61999,
+  "rpcUrl": "https://studio.genlayer.com/api",
+  "explorer": "https://explorer-studio.genlayer.com",
+  "currency": "GEN",
+  "faucet": "sim_fundAccount",
+  "confirmations": 1,
+  "contracts": {
+    "seatline": "0x086dFd7B7109978b037F534569de4c1be40620aA"
+  },
+  "deployedAt": null,
+  "deploymentTx": null,
+  "bytecodeHash": null
+}

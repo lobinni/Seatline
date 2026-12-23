@@ -1,0 +1,16 @@
+{
+  "source": "unit-test",
+  "description": "A settled record where one constituency loses every seat and the plan freezes.",
+  "input": {
+    "codes": ["KEN", "IND"],
+    "year": 2022,
+    "seats": 5,
+    "counts": [54252461, 1417173101]
+  },
+  "expected": {
+    "status": "FROZEN",
+    "allocation": [0, 5],
+    "populations": [54252461, 1417173101],
+    "frozen": true
+  }
+}

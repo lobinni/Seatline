@@ -1,0 +1,14 @@
+{
+  "note": "Blank draft input. Replace every value before use. Nothing here is deployed or submitted.",
+  "left": "",
+  "right": "",
+  "year": 0,
+  "seats": 0,
+  "delegate": "",
+  "bounds": {
+    "codes": ["KEN", "UGA", "BRA", "IND", "CAN", "JPN", "FRA", "DEU"],
+    "year": { "min": 2000, "max": 2022 },
+    "seats": { "min": 3, "max": 51 },
+    "delegate": "Must differ from the sender and must not be the zero address"
+  }
+}

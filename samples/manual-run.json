@@ -1,0 +1,50 @@
+{
+  "note": "Rule cases for the local walkthrough plus the invariants to assert on a live record. Nothing here is submitted to a network.",
+  "ruleCases": [
+    {
+      "name": "both sides represented",
+      "codes": ["KEN", "UGA"],
+      "year": 2022,
+      "seats": 11,
+      "counts": [54252461, 47312719],
+      "expectedAllocation": [6, 5],
+      "expectedStatus": "RATIFIED"
+    },
+    {
+      "name": "one side silenced",
+      "codes": ["KEN", "IND"],
+      "year": 2022,
+      "seats": 5,
+      "counts": [54252461, 1417173101],
+      "expectedAllocation": [0, 5],
+      "expectedStatus": "FROZEN"
+    },
+    {
+      "name": "equal remainders",
+      "codes": ["UGA", "KEN"],
+      "year": 2022,
+      "seats": 7,
+      "counts": [50, 50],
+      "expectedAllocation": [4, 3],
+      "expectedStatus": "RATIFIED"
+    }
+  ],
+  "liveInvariants": [
+    "allocation sums to seats",
+    "populations are two strictly positive integers in the order of codes",
+    "status RATIFIED implies both allocation entries are at least 1",
+    "status FROZEN implies at least one allocation entry is 0",
+    "a settled record returns byte-identical content on every later read",
+    "total() equals the highest existing record id",
+    "a second settlement of the same id is rejected with PLAN_FINAL"
+  ],
+  "manualSections": [
+    "docs/manual-test-plan.md#section-1--read-the-network-without-a-wallet",
+    "docs/manual-test-plan.md#section-3--check-the-guards-before-spending-anything",
+    "docs/manual-test-plan.md#section-4--draft-from-the-planner",
+    "docs/manual-test-plan.md#section-5--prove-the-planner-cannot-settle",
+    "docs/manual-test-plan.md#section-6--settle-from-the-delegate",
+    "docs/manual-test-plan.md#section-7--exercise-the-rule-walkthrough",
+    "docs/manual-test-plan.md#section-8--confirm-the-read-only-path"
+  ]
+}

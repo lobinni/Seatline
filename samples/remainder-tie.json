@@ -1,0 +1,16 @@
+{
+  "source": "unit-test",
+  "description": "Equal remainders are broken by the lexicographically greater constituency code.",
+  "input": {
+    "codes": ["UGA", "KEN"],
+    "year": 2022,
+    "seats": 7,
+    "counts": [50, 50]
+  },
+  "expected": {
+    "status": "RATIFIED",
+    "allocation": [4, 3],
+    "populations": [50, 50],
+    "frozen": false
+  }
+}
